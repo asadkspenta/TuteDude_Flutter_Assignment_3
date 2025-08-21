@@ -1,16 +1,52 @@
-# tutedude_assignment_three
+# 📱 tutedude_assignment_three
 
-A new Flutter project.
+A simple and interactive Flutter app demonstrating basic stateful widgets and UI updates — perfect for beginners learning Flutter.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+This app includes 4 interactive UI features:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- 🎨 **Color Change Counter**  
+  Tap to change the background color randomly.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- 😀 **Emoji Mood Counter**  
+  Displays different emoji faces based on how many times the button is pressed (😐 → 🙂 → 😄 → 🤩 → 😐).
+
+- 🔄 **Shape Switcher**  
+  Tap to switch between square, rounded rectangle, and circle container shapes.
+
+- 🔠 **Font Size Grower**  
+  Increases text size with each tap; resets after reaching a threshold.
+
+---
+
+## 📸 Screenshots
+
+> Add these images to a `screenshots/` folder in your root directory.
+
+### 🖼️ 1. Initial State
+
+Shows default white background, 😐 emoji, square shape, and default font size.
+
+![Initial UI](images/screen1.png)
+
+---
+
+### 🖼️ 2. After Interaction
+
+After tapping each button once: new color, 🙂 emoji, rounded box, larger text.
+
+![After Interaction](images/screen2.png)
+
+---
+
+### 🖼️ 3. Multiple Interactions
+
+Displays multiple cycles: random background, 🤩 emoji, circle shape, max font size.
+
+![Final UI](images/screen3.png)
+
+---
+
